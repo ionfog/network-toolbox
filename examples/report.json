@@ -1,0 +1,59 @@
+{
+  "phases": [
+    {
+      "source": "synthetic",
+      "scenario": "normal",
+      "up": 1,
+      "ipv4": 1,
+      "gateways": 1,
+      "routes": 1,
+      "dns_configured": true,
+      "wifi": "connected",
+      "signal_pct": 86,
+      "channel": 36,
+      "rx_mbps": 866,
+      "tx_mbps": 866,
+      "resolution": "ok",
+      "tcp": "ok",
+      "sent": 5,
+      "received": 5,
+      "loss_pct": 0.0,
+      "mean_ms": 12,
+      "p95_ms": 14,
+      "jitter_ms": 1.25,
+      "finding": "No rule triggered within available observations"
+    },
+    {
+      "source": "synthetic",
+      "scenario": "congestion",
+      "up": 1,
+      "ipv4": 1,
+      "gateways": 1,
+      "routes": 1,
+      "dns_configured": true,
+      "wifi": "connected",
+      "signal_pct": 44,
+      "channel": 36,
+      "rx_mbps": 144,
+      "tx_mbps": 144,
+      "resolution": "ok",
+      "tcp": "ok",
+      "sent": 5,
+      "received": 4,
+      "loss_pct": 20.0,
+      "mean_ms": 125,
+      "p95_ms": 195,
+      "jitter_ms": 65,
+      "finding": "ICMP replies missing; filtering is possible / Mean round trip reached 100 ms / Weak reported signal"
+    }
+  ],
+  "delta": {
+    "mean_ms": 113,
+    "p95_ms": 181,
+    "jitter_ms": 63.75,
+    "loss_pct": 20.0,
+    "signal_pct": -42,
+    "rx_mbps": -722,
+    "tx_mbps": -722
+  }
+}
